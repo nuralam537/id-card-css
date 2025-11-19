@@ -1,0 +1,55 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.main-box{
+width: 300px;
+height: 500px;
+border: 2px solid rgb(206, 4, 4);
+background-color: rgba(0, 255, 76, 0.2);
+margin: 25px auto;
+border-radius: 15px;
+}
+
+.id-title{
+border: 1px solid;
+color: rgb(14, 14, 13);
+width: fit-content;
+margin: 25px auto;
+border-radius: 20px;
+padding: 0 15px;
+}
+
+.id-photo{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+border: 1px solid;
+display: block;
+margin: auto;
+
+}
+
+.name-position{
+text-align: center;
+}
+
+hr{
+width: 60%;
+margin: auto;
+margin-top: 5px;
+border-width: 2px;
+border-color: black;
+}
+
+table{
+margin: auto;
+margin-top: 15px;
+width: 60%;
+}
+
+table tr td{
+padding: 5px;
+}
